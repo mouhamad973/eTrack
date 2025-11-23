@@ -1,8 +1,11 @@
+import { UserButton } from "@clerk/nextjs";
 import Link from "next/link";
+import Navbar from "./components/NavBar";
 
 export default function Home() {
   return (
     <div>
+      <Navbar />
       <div className="flex items-center justify-center flex-col py-10 w-full">
 
         <div className="flex flex-col">
@@ -13,8 +16,8 @@ export default function Home() {
             Suivez vos budget et vos depenses <br /> en toute simplicité avec notre application intuitive !
           </p>
           <div className="flex justify-center items-center">
-            <Link href={""} className="btn btn-sm md:btn-md btn-outline btn-accent">Se connecter</Link>
-            <Link href={""} className="btn btn-sm md:btn-md btn-accent ml-2">S'inscrire</Link>
+            <Link href={"/sign-in"} className="btn btn-sm md:btn-md btn-outline btn-accent">Se connecter</Link>
+            <Link href={"/sign-up"} className="btn btn-sm md:btn-md btn-accent ml-2">S'inscrire</Link>
           </div>
         </div>
       </div>
